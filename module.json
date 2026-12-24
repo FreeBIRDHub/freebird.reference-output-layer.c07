@@ -1,0 +1,49 @@
+{
+  "artefact_paths": "module",
+  "artefacts": [
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/cube.csv",
+      "rows_written": 871,
+      "semantic_type": "cube",
+      "sha256": "ade55e6648c5e0c4059f2c3440546b60b86f056b8a4ea6b9497db35f71e6da08",
+      "source_file": "artefacts/smcubes_artefacts/cube.csv"
+    },
+    {
+      "artefact_type": "smcubes_csv",
+      "output_file": "artefacts/smcubes_artefacts/cube_structure_item.csv",
+      "rows_written": 7309,
+      "semantic_type": "cube_structure_item",
+      "sha256": "33d44742a0f08cf5b468aa556b8ed265abe52de3cd4a4a8298d8aaecab1718ac",
+      "source_file": "artefacts/smcubes_artefacts/cube_structure_item.csv"
+    }
+  ],
+  "dependency_types": {
+    "derived_from": [
+      "freebird.report-template.c-07-00-a",
+      "freebird.semantic-integrations.c07"
+    ],
+    "references": [
+      "freebird.reference-definitions.c07",
+      "freebird.reference-definition-extensions.c07"
+    ]
+  },
+  "dependency_versions": {
+    "freebird.reference-definition-extensions.c07": "v1.3.0",
+    "freebird.reference-definitions.c07": "v1.3.0",
+    "freebird.report-template.c-07-00-a": "v1.3.0",
+    "freebird.semantic-integrations.c07": "v1.3.0"
+  },
+  "description": "C 07.00.a equity-exposures reference cube and its 870 datapoint cubes.",
+  "module_id": "freebird.reference-output-layer.c07",
+  "module_type": "reference_output_layer",
+  "publication_release": "v1.3.0",
+  "repository_source": {
+    "branch": "v1.3.0",
+    "path": ".",
+    "repository_url": "https://github.com/FreeBIRDHub/freebird.reference-output-layer.c07"
+  },
+  "smcubes_standard": "2.0",
+  "status": "release",
+  "version": "v1.3.0"
+}
